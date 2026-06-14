@@ -1,0 +1,170 @@
+[
+  {
+    "id": "1",
+    "name": "Embroidered Lawn Kurta",
+    "brand": "Gul Ahmed",
+    "category": "kurta",
+    "description": "Premium lawn fabric with intricate embroidery",
+    "basePrice": 4500,
+    "images": ["https://picsum.photos/seed/laam-kurta-1/600/800"],
+    "variants": [
+      { "id": "v1", "size": "XS", "stock": 0 },
+      { "id": "v2", "size": "S",  "stock": 3 },
+      { "id": "v3", "size": "M",  "stock": 0 },
+      { "id": "v4", "size": "L",  "stock": 7 },
+      { "id": "v5", "size": "XL", "stock": 2 }
+    ],
+    "delivery": {
+      "standard": { "days": 5, "price": 200 },
+      "express":  { "days": 2, "price": 450 }
+    },
+    "similarProductIds": ["2", "3", "4", "5"]
+  },
+  {
+    "id": "2",
+    "name": "Printed Chiffon Dupatta Set",
+    "brand": "Khaadi",
+    "category": "kurta",
+    "description": "Lightweight chiffon with modern print",
+    "basePrice": 6200,
+    "images": ["https://picsum.photos/seed/laam-kurta-2/600/800"],
+    "variants": [
+      { "id": "v6",  "size": "XS", "stock": 1 },
+      { "id": "v7",  "size": "S",  "stock": 0 },
+      { "id": "v8",  "size": "M",  "stock": 4 },
+      { "id": "v9",  "size": "L",  "stock": 0 },
+      { "id": "v10", "size": "XL", "stock": 6 }
+    ],
+    "delivery": {
+      "standard": { "days": 4, "price": 200 },
+      "express":  { "days": 1, "price": 450 }
+    },
+    "similarProductIds": ["1", "3", "6", "4"]
+  },
+  {
+    "id": "3",
+    "name": "Cotton Casual Shalwar Kameez",
+    "brand": "Sapphire",
+    "category": "kurta",
+    "description": "Breathable cotton for everyday comfort",
+    "basePrice": 3800,
+    "images": ["https://picsum.photos/seed/laam-kurta-3/600/800"],
+    "variants": [
+      { "id": "v11", "size": "XS", "stock": 5 },
+      { "id": "v12", "size": "S",  "stock": 2 },
+      { "id": "v13", "size": "M",  "stock": 0 },
+      { "id": "v14", "size": "L",  "stock": 3 },
+      { "id": "v15", "size": "XL", "stock": 0 }
+    ],
+    "delivery": {
+      "standard": { "days": 6, "price": 150 },
+      "express":  { "days": 2, "price": 400 }
+    },
+    "similarProductIds": ["1", "2", "5", "7"]
+  },
+  {
+    "id": "4",
+    "name": "Silk Blend Anarkali Kurta",
+    "brand": "Maria B",
+    "category": "kurta",
+    "description": "Flowing anarkali silhouette in a soft silk blend",
+    "basePrice": 7800,
+    "images": ["https://picsum.photos/seed/laam-kurta-4/600/800"],
+    "variants": [
+      { "id": "v16", "size": "XS", "stock": 2 },
+      { "id": "v17", "size": "S",  "stock": 4 },
+      { "id": "v18", "size": "M",  "stock": 6 },
+      { "id": "v19", "size": "L",  "stock": 5 },
+      { "id": "v20", "size": "XL", "stock": 3 }
+    ],
+    "delivery": {
+      "standard": { "days": 4, "price": 250 },
+      "express":  { "days": 2, "price": 500 }
+    },
+    "similarProductIds": ["1", "5", "8", "2"]
+  },
+  {
+    "id": "5",
+    "name": "Block Print Cotton Kurta",
+    "brand": "Generation",
+    "category": "kurta",
+    "description": "Hand block-printed cotton with a relaxed fit",
+    "basePrice": 3200,
+    "images": ["https://picsum.photos/seed/laam-kurta-5/600/800"],
+    "variants": [
+      { "id": "v21", "size": "XS", "stock": 6 },
+      { "id": "v22", "size": "S",  "stock": 0 },
+      { "id": "v23", "size": "M",  "stock": 4 },
+      { "id": "v24", "size": "L",  "stock": 8 },
+      { "id": "v25", "size": "XL", "stock": 2 }
+    ],
+    "delivery": {
+      "standard": { "days": 5, "price": 150 },
+      "express":  { "days": 2, "price": 400 }
+    },
+    "similarProductIds": ["1", "4", "3", "7"]
+  },
+  {
+    "id": "6",
+    "name": "Festive Sequin Kurta",
+    "brand": "Sana Safinaz",
+    "category": "kurta",
+    "description": "Statement sequin work for evening occasions",
+    "basePrice": 9500,
+    "images": ["https://picsum.photos/seed/laam-kurta-6/600/800"],
+    "variants": [
+      { "id": "v26", "size": "XS", "stock": 1 },
+      { "id": "v27", "size": "S",  "stock": 3 },
+      { "id": "v28", "size": "M",  "stock": 0 },
+      { "id": "v29", "size": "L",  "stock": 2 },
+      { "id": "v30", "size": "XL", "stock": 5 }
+    ],
+    "delivery": {
+      "standard": { "days": 6, "price": 250 },
+      "express":  { "days": 3, "price": 550 }
+    },
+    "similarProductIds": ["2", "8", "7", "1"]
+  },
+  {
+    "id": "7",
+    "name": "Everyday Jersey Kurta",
+    "brand": "Bonanza Satrangi",
+    "category": "kurta",
+    "description": "Soft stretch jersey for all-day comfort",
+    "basePrice": 2800,
+    "images": ["https://picsum.photos/seed/laam-kurta-7/600/800"],
+    "variants": [
+      { "id": "v31", "size": "XS", "stock": 5 },
+      { "id": "v32", "size": "S",  "stock": 7 },
+      { "id": "v33", "size": "M",  "stock": 9 },
+      { "id": "v34", "size": "L",  "stock": 4 },
+      { "id": "v35", "size": "XL", "stock": 0 }
+    ],
+    "delivery": {
+      "standard": { "days": 4, "price": 150 },
+      "express":  { "days": 1, "price": 350 }
+    },
+    "similarProductIds": ["3", "5", "8", "1"]
+  },
+  {
+    "id": "8",
+    "name": "Banarsi Formal Kurta",
+    "brand": "Nishat Linen",
+    "category": "kurta",
+    "description": "Woven banarsi detailing for formal events",
+    "basePrice": 11200,
+    "images": ["https://picsum.photos/seed/laam-kurta-8/600/800"],
+    "variants": [
+      { "id": "v36", "size": "XS", "stock": 0 },
+      { "id": "v37", "size": "S",  "stock": 2 },
+      { "id": "v38", "size": "M",  "stock": 3 },
+      { "id": "v39", "size": "L",  "stock": 6 },
+      { "id": "v40", "size": "XL", "stock": 4 }
+    ],
+    "delivery": {
+      "standard": { "days": 5, "price": 250 },
+      "express":  { "days": 2, "price": 500 }
+    },
+    "similarProductIds": ["6", "4", "2", "3"]
+  }
+]
